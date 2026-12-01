@@ -115,7 +115,7 @@ mv Corpus_SPARTA ./data/corpus
 2. **Dataset_SPARTA.zip**
 ```bash
 unzip Dataset_SPARTA.zip
-mv Dataset_SPARTA ./data/docker-entrypoint-initdb.d
+mv Dataset_SPARTA/* ./data/docker-entrypoint-initdb.d/
 ```
 
 ### Download & Run Large Language Model
