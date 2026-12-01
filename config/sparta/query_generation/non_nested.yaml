@@ -9,8 +9,8 @@ seed: 1234
 output_path: data/sparta/iclr_results/nba/non_nested_wo_agg.out
 previous_generated_queries_path: /root/TextDBQA/data/sparta/workload/nba.out
 log_path: data/sparta/results/debug.log
-dtype_path: data/sparta/docker-entrypoint-initdb.d/nba/dtype_dict.json
-schema_path: data/sparta/docker-entrypoint-initdb.d/nba/schema.json
+dtype_path: data/docker-entrypoint-initdb.d/nba/dtype_dict.json
+schema_path: data/docker-entrypoint-initdb.d/nba/schema.json
 domain: movie
 table_info:
 IDS:
